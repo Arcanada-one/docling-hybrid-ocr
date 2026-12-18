@@ -1,0 +1,10 @@
+docling>=2.60.0
+docling-core>=2.50.0
+pymupdf>=1.24.0
+openpyxl>=3.1.0
+psutil>=6.0.0
+jsonschema>=4.22.0
+Pillow>=10.0.0
+mlx-vlm>=0.1.25; sys_platform == "darwin" and platform_machine == "arm64"
+mlx-lm>=0.22.0; sys_platform == "darwin" and platform_machine == "arm64"
+ocrmac>=1.0.0; sys_platform == "darwin"
