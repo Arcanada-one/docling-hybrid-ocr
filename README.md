@@ -5,7 +5,7 @@
 Benchmarked end-to-end on **13,579 pages** across **18 full books (6,947 pages)** and a **100-work multilingual corpus (13 formats, 7 languages, 6,632 PDF/DjVu/PS pages + 46 native non-PDF files)** on a single **MacBook Pro M4 Max (48 GB)** — with **0 crashes, 0 timeouts, 171/171 schema-valid knowledge packages, and 0 MB RAM left resident after exit**.
 
 - **Interactive Benchmarks:** [🇷🇺 Russian Dashboard](https://arcanada.page/NhUN0k3J) · [🇬🇧 English Dashboard](https://arcanada.page/6wNlCC3o)
-- **Knowledge Contract Schema:** [Arcanada-one/knowledge-contract](https://github.com/Arcanada-one/knowledge-contract) (`book-package/2`)
+- **Knowledge Contract:** [contract.place](https://contract.place) · [Arcanada-one/knowledge-contract](https://github.com/Arcanada-one/knowledge-contract) (`book-package/2`)
 
 ---
 
