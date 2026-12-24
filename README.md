@@ -125,6 +125,11 @@ export MLX_SERVER_BIN="$(which mlx_lm.server)"
 
 ---
 
+## About
+
+Docling Hybrid OCR is a project of the Laboratory of Autonomous Systems and Technologies (LAST), Arcanada: <https://arcanada.ai/en/>. Contact: mail@arcanada.ai.
+
+
 ## License
 
 [MIT](LICENSE)
